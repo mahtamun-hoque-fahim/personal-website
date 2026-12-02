@@ -221,7 +221,8 @@ lib/
 ├── db/queries.ts           — typed data-access functions (cached reads use unstable_cache + tags)
 ├── cloudinary.ts           — signed image uploads (avatar, skills, About images)
 ├── constants.ts, blog-image.ts, email.ts (Resend templates), markdown.ts (zero-dep renderer), utils.ts
-public/                     — llms.txt, grain.png (film grain tile), images/fahim-hero.webp (hero portrait)
+public/                     — llms.txt (static, hand-maintained: refresh it when projects, posts or credentials
+                              change in the dashboard), grain.png (film grain tile), images/fahim-hero.webp (hero portrait)
 drizzle/                    — generated migrations (0000 ... latest)
 scripts/                    — create-admin.ts, export-backup.ts (run before migrations),
                               credentials seed/sync/patch scripts (one-off), patch-noble-ciphers.js (postinstall)
