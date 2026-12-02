@@ -59,6 +59,17 @@ npm run dev
 
 ## Session Log
 
+### 2026-12-02 (llms refresh): llms.txt synced with the live site, branch `llms-refresh` (off `main`)
+- Agent: Claude Edge
+- Request (Fahim): check the repo is in sync, scour every page of the live site, update `public/llms.txt` and README if needed.
+- Sync: local `main` equals `origin/main` (0 ahead, 0 behind). The live About page serves the `sticky md:top-28` markup from PR #29, so production runs the latest `main`. Unrelated local change left alone: `package-lock.json` (25 lines removed, uncommitted, not mine).
+- Method: fetched the sitemap and all six public pages with curl, converted to text, compared with `llms.txt`.
+- Stale in `llms.txt`, now fixed: projects 16 to 19 (new Figly, ImageSmith, Orbyt); blog 12 to 18 posts (6 new; the breakup post moved to `/blog/rewiring-heartbreak-snowy-hill-analogy`; the AI-and-cancer post is gone, both old URLs 404); live links for D-SHASTHO, LearnBEE, LearnDE, MockX, Notably (previously GitHub only); "Deprecated" labels on Formify and Memoriza dropped (the site no longer shows status); new Experience Highlights section (FlyRank AI internship, BGC Trust University, Interting Digital, Lubuntu); Contact page email; tech stack rebuilt from the live marquee and project tags (Supabase, Prisma, Docker, After Effects, CI/CD dropped because nothing on the site lists them).
+- JUDGEMENT CALL: experience now reads "7+ years of design and 4+ years of building", the live Credentials page's own claim; the 2026-10-11 entry used "designing since 2016 and building for 2+ years". Pick one and make the site match.
+- Live inconsistencies NOT fixed (DB content, dashboard): About says he is lead designer at Interting Digital, Credentials says that role ended Jun 2026; the About and Credentials CTA texts differ by a dash; Bindu still says "better then NGL"; the site project card is titled "Fahim." while the brand elsewhere is "Mahtamun".
+- README: noted that `llms.txt` is static and must be refreshed by hand.
+- Verified: content only, no code touched; no build needed.
+
 ### 2026-10-13 (about-layouts): switchable About layouts, branch `about-layouts` (off `main`)
 - Agent: Claude Edge
 - Request (Fahim, with a screenshot of the live About page): (1) the honest story gets its text on the right; (2) a switchable layout with no images, two blocks only; (3) a switchable layout with one long image on the left, fixed, and the two text blocks on the right scrolling; keep ratios and resolutions as hints in the dashboard.

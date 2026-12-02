@@ -1,63 +1,80 @@
 # Mahtamun Hoque Fahim
 
-> Aspiring AI engineer, full-stack web developer, and UI/UX designer from Chattogram, Bangladesh. Designing since 2016 and building websites for 2+ years, with 16 shipped projects listed on this site, Fahim bridges the gap between design and engineering — doing both without a handoff. He builds things that look good and work better.
+> Aspiring AI engineer, full-stack web developer, and UI/UX designer from Chattogram, Bangladesh. A Computer Science and Engineering student at BGC Trust University Bangladesh with 7+ years of design and 4+ years of building, Fahim bridges the gap between design and engineering, doing both without a handoff. He builds backend systems, AI-powered applications, and full-stack web products, with 19 shipped projects listed on this site.
 
-Fahim is a self-taught designer and developer who learned by reverse-engineering things he loved. He started designing to understand why interfaces feel the way they do, and started coding because he couldn't communicate what he wanted to developers. Both became strengths. He is open to selective freelance projects and collaborations where design and development genuinely matter.
+Fahim is a self-taught designer and developer who learned by reverse-engineering things he loved. He started building websites because he couldn't communicate what he wanted to developers, and started designing seriously because he couldn't stand ugly interfaces. Both became strengths. In 2026 he completed a Frontend AI Engineering internship at FlyRank AI and earned several Anthropic certifications (AI Fluency, Model Context Protocol). He is open to freelance projects, collaborations, and full-time opportunities.
 
 ## Site Pages
 
-- [Home](https://mahtamunhoquefahim.vercel.app/): Hero ("Build, Deploy, Secure"), what he does, selected projects, and recent blog posts.
-- [About](https://mahtamunhoquefahim.vercel.app/about): The honest story: personal backstory, how he learned design and code, and what he cares about.
-- [Credentials](https://mahtamunhoquefahim.vercel.app/credentials): Timeline, certifications, community roles, and open-source contributions.
-- [Projects](https://mahtamunhoquefahim.vercel.app/projects): All 16 shipped projects, with a ticker of the 26 technologies used across them.
-- [Blog](https://mahtamunhoquefahim.vercel.app/blog): 12 articles on design, development, AI, learning resources, and personal reflections.
-- [Contact](https://mahtamunhoquefahim.vercel.app/contact): Inquiry form for project collaborations.
+- [Home](https://mahtamunhoquefahim.vercel.app/): Hero ("Build, Deploy, Secure"), what he builds (backend systems, AI-powered applications, web products), selected work, and the latest blog posts.
+- [About](https://mahtamunhoquefahim.vercel.app/about): "Designer who codes. Dev who designs." The honest story of how he learned design and code, and who he is today as a CSE student and designer.
+- [Credentials](https://mahtamunhoquefahim.vercel.app/credentials): Experience and education timeline, certifications grouped by domain (AI, web engineering, design, humanitarian), community and service roles, and notable open-source contributions (Lubuntu artwork, Zen Browser mod).
+- [Projects](https://mahtamunhoquefahim.vercel.app/projects): All 19 shipped projects, with a ticker of the technologies used across them.
+- [Blog](https://mahtamunhoquefahim.vercel.app/blog): 18 articles on AI coding tools, web development, learning resources, productivity, and personal reflections.
+- [Contact](https://mahtamunhoquefahim.vercel.app/contact): Inquiry form for freelance projects, collaborations, and full-time roles. Email: mahtamunhoquefahim@pm.me. Usually replies within 24 hours.
+
+## Experience Highlights
+
+- Frontend AI Engineering Intern, FlyRank AI (Jul 2026 to Sep 2026): AI-powered frontend systems, 14 assignments, capstone "Flavorly", recommendation letter.
+- B.Sc (Hons.) Computer Science & Engineering, BGC Trust University Bangladesh (Jul 2025 to present).
+- Lead Designer, Interting Digital (Nov 2025 to Jun 2026), after two years as its Graphic Designer (Nov 2023 to Nov 2025): built and later rebranded the agency's visual identity and design system.
+- Freelance and contract graphic design since 2021 (Sulphuric Bench, Loraz, Datos Marketing Tour, Failed Camera Stories).
+- Official contributor to Lubuntu 21.10 and 22.04 LTS (default wallpaper and greeter artwork).
 
 ## Projects
 
-- [Bindu](https://bindu-here.vercel.app/): E2E encrypted anonymous messaging inbox. Shared links let anyone send private messages; replies use emoji vibes. Client-side WebCrypto — the server never reads messages. Stack: Next.js, TypeScript, Tailwind CSS, Neon, WebCrypto.
+- [Bindu](https://bindu-here.vercel.app/): E2E encrypted anonymous messaging inbox. Shared links let anyone send private messages; replies use emoji vibes. Client-side WebCrypto, so the server never reads messages. Stack: Next.js, TypeScript, Tailwind CSS, Neon, WebCrypto.
 - [Cleanify](https://doc-cleanify.vercel.app): Document conversion tool that turns uploaded images or scans into clean, typed PDFs. Stack: Next.js, TypeScript, Tailwind CSS.
-- [D-SHASTHO](https://github.com/Tanvir83775757676/D-SHASTHO): AI-powered diabetes management platform for Bangladesh's 84 million at-risk diabetics. Features glucose analytics, consultations with 200+ doctors, a Bengali food GI guide, medication reminders, and CGM monitoring. Built with Cox's Bazar Medical College Debating Club. Stack: Next.js, TypeScript, Drizzle ORM, Neon, Tailwind CSS.
-- [Mahtamun. (this site)](https://mahtamunhoquefahim.vercel.app): Personal portfolio and blog. Next.js 16 App Router, Drizzle ORM on Neon PostgreSQL, Better Auth with email-allowlist admin, Resend for email, Cloudinary image uploads, and an admin dashboard that edits almost every page.
-- [Fontina](https://fontina-convert.vercel.app): Browser-based font converter. Turns any font file into WOFF2 using a WASM build of fonttools — no server required. Stack: Next.js, TypeScript, Tailwind CSS, WASM, fonttools.
-- [Formify](https://oneformify.vercel.app): Form-building SaaS for organizations. Create forms, collect responses, export as CSV/JSON/PDF via SheetJS and jsPDF. Stack: Next.js, TypeScript, Tailwind CSS, Neon, Clerk. (Deprecated)
-- [LearnBEE](https://github.com/mahtamun-hoque-fahim/learn-BEE): University-level Basic Electrical Engineering platform with animated theory, KaTeX formulas, interactive SVG circuit simulators, randomised quizzes, and exam-mode prep. Stack: Next.js, TypeScript, Tailwind CSS, Neon, KaTeX.
-- [LearnDE](https://github.com/mahtamun-hoque-fahim/learnDE): Interactive Differential Equations course for CSE students. Structured chapters, quizzes, cheat-sheet, and role-based dashboards (student/staff/admin). Based on H.K. Dass's textbook. Stack: Next.js, TypeScript, Tailwind CSS, Neon, Better Auth.
-- [Memoriza](https://memorizaa.vercel.app): Date reminder service with daily email cron jobs, QR code generation, and cover image uploads. Stack: Next.js, TypeScript, Tailwind CSS, Neon, Auth.js. (Deprecated)
-- [MockX](https://github.com/mahtamun-hoque-fahim/mockX): MacBook mockup generator. Two styles (screen-only and full desk scene), any resolution, PNG export. Stack: Next.js, Tailwind CSS, Neon, Better Auth, html2canvas.
-- [Neura](https://neura-whiteboard.vercel.app): Collaborative infinite whiteboard with hand-drawn aesthetic, pure-SVG drawing engine, AI sketch-to-diagram tool, EEE/BEE circuit symbol library, and Liveblocks multiplayer. Stack: Next.js, TypeScript, Tailwind CSS, Liveblocks, Zustand.
-- [Notably](https://github.com/mahtamun-hoque-fahim/notably): Browser-native voice-to-text notes using the Web Speech API — no API keys, works offline. Freemium model with Stripe-powered Pro tier for cloud sync and AI enrichment. Stack: Next.js, TypeScript, Web Speech API, Neon, Stripe.
+- [D-SHASTHO](https://d-shastho.vercel.app): AI-powered diabetes management platform for Bangladesh's 84 million at-risk diabetics. Glucose analytics, consultations with 200+ doctors, a Bengali food GI guide, medication reminders, and CGM monitoring. Built with Cox's Bazar Medical College Debating Club. Stack: Next.js, TypeScript, Drizzle ORM, Neon, Tailwind CSS.
+- [This site](https://mahtamunhoquefahim.vercel.app): Personal portfolio and blog. Next.js 16 App Router, Drizzle ORM on Neon PostgreSQL, Better Auth with email-allowlist admin, Resend for email, Cloudinary image uploads, and an admin dashboard that edits almost every page.
+- [Figly](https://figly-here.vercel.app): Turns any text into copyable ASCII art with live previews in 41 figlet fonts, wrapping, frames, downloads, and share links that restore the exact result. Fully client-side. Stack: Next.js, TypeScript, Tailwind CSS.
+- [Fontina](https://fontina-convert.vercel.app): Browser-based font converter. Turns any font file into WOFF2 using a WASM build of fonttools, no server required. Stack: Next.js, TypeScript, Tailwind CSS, WASM, fonttools.
+- [Formify](https://oneformify.vercel.app): Form-building SaaS for organizations and events. Create forms, collect responses, export as CSV/JSON/PDF via SheetJS and jsPDF. Stack: Next.js, TypeScript, Tailwind CSS, Neon, Clerk.
+- [ImageSmith](https://imagesmith.vercel.app): Free batch image-to-WebP converter that runs entirely client-side (libwebp compiled to WASM), keeps folder structure, one-click ZIP download, no uploads. Also available as a CLI. Stack: Next.js, WebAssembly.
+- [LearnBEE](https://learn-basic-electrical-engineering.vercel.app): University-level Basic Electrical Engineering platform with animated theory, KaTeX formulas, interactive SVG circuit simulators, randomised quizzes, and exam-mode prep. Stack: Next.js, TypeScript, Tailwind CSS, Neon, KaTeX.
+- [LearnDE](https://learn-differential-equation.vercel.app): Interactive Differential Equations course for CSE students. Structured chapters, randomised quizzes, a cheat-sheet, bonus problems, and role-based dashboards (student/staff/admin). Based on H.K. Dass's textbook. Stack: Next.js, TypeScript, Tailwind CSS, Neon, Better Auth.
+- [Memoriza](https://memorizaa.vercel.app): Date reminder service with daily email cron jobs, QR code generation, cover image uploads, and view tracking. Stack: Next.js, TypeScript, Tailwind CSS, Neon, Auth.js.
+- [MockX](https://mockx-live.vercel.app): MacBook mockup generator. Two styles (screen-only and full desk scene), any resolution, PNG export. Stack: Next.js, Tailwind CSS, Neon, Better Auth, html2canvas.
+- [Neura](https://neura-whiteboard.vercel.app): Collaborative infinite whiteboard with a hand-drawn aesthetic, pure-SVG drawing engine, AI sketch-to-diagram tool, EEE/BEE circuit symbol library, and Liveblocks multiplayer. Stack: Next.js, TypeScript, Tailwind CSS, Liveblocks, Zustand.
+- [Notably](https://notably-live.vercel.app): Browser-native voice-to-text notes using the Web Speech API, no API keys, works offline. Freemium (five free notes a day) with a Stripe-powered Pro tier for cloud sync, advanced exports, and AI enrichment. Stack: Next.js, TypeScript, Web Speech API, Neon, Stripe.
+- [Orbyt](https://orbyt-here.vercel.app): Dark-mode learning tracker for developers following YouTube tutorials. Phase-based checklists, five analytics charts, and daily push notification reminders. Stack: Next.js 16, TypeScript, MUI v6, Drizzle ORM, Neon, Better Auth.
 - [Raisy](https://raisy-polling.vercel.app): Real-time polling platform for group decisions. No sign-up needed; live vote counts via WebSockets. Stack: Next.js, TypeScript, Tailwind CSS, Ably, Neon, Framer Motion.
-- [Sentri](https://sentri-here.vercel.app): Zero-knowledge password manager. All encryption/decryption happens client-side with WebCrypto. Supports logins, cards, notes; watchtower for breach detection; secure one-time sharing links. Stack: Next.js, TypeScript, Tailwind CSS, Neon, Clerk, WebCrypto.
+- [Sentri](https://sentri-here.vercel.app): Zero-knowledge password manager. All encryption and decryption happen client-side with WebCrypto. Supports logins, cards, notes; watchtower for breach detection; secure one-time sharing links. Stack: Next.js, TypeScript, Tailwind CSS, Neon, Clerk, WebCrypto.
 - [claudia](https://claudia-landing.vercel.app): Browser extension to export Claude.ai conversations as print-ready PDFs. Dark/light themes, full or partial export, LaTeX via KaTeX, syntax highlighting via Prism.js. Manifest V3. Stack: JavaScript, CSS, HTML, KaTeX, Prism.js.
-- [zen-mod](https://github.com/mahtamun-hoque-fahim/zen-mod-more-better-toast): CSS mod for Zen Browser replacing default toasts with a frosted-glass pill. Sidebar-aware positioning. Stack: CSS.
+- [zen-mod](https://github.com/mahtamun-hoque-fahim/zen-mod-more-better-toast): CSS mod for Zen Browser replacing default toasts with a frosted-glass pill, with sidebar-aware positioning. Accepted into the Zen Browser store. Stack: CSS.
 
 ## Blog Posts
 
+- [I Built ImageSmith CLI: A Free, Client-Side WebP Converter for Developers Who Refuse to Paywall](https://mahtamunhoquefahim.vercel.app/blog/i-built-imagesmith-cli-free-webp-converter): Converting whole folder trees to WebP with the ImageSmith web app and its 5.4 KB CLI, and why he built both.
+- [Notion vs Google Keep for University Students](https://mahtamunhoquefahim.vercel.app/blog/notion-vs-google-keep-best-app-university-life-students): Why both apps fall short for busy uni students, and a practical student productivity workflow.
+- [Ugly Today Beats Perfect Never](https://mahtamunhoquefahim.vercel.app/blog/ugly-today-beats-perfect-never): Personal essay on perfectionism and finally shipping a portfolio instead of waiting to "level up".
+- [I Built ImageSmith: A Free, Client-Side WebP Converter for Developers Who Refuse to Paywall](https://mahtamunhoquefahim.vercel.app/blog/i-built-imagesmith-a-free-client-side-webp-converter-for-developers-who-refuse-to-paywall): How ImageSmith was built with Next.js 16, libwebp WASM, and JSZip: batch, client-side, folder-structure-preserving, free.
+- [The Complete Guide to Maintaining Your Free AI Engineering Stack](https://mahtamunhoquefahim.vercel.app/blog/maintain-free-ai-engineering-stack-updates-opencode-openhands-ecc-superpowers): Commands, troubleshooting, and a monthly checklist for updating OpenCode, OpenHands, ECC, Superpowers, and OpenRouter.
+- [The Ultimate Free Claude Code Alternative](https://mahtamunhoquefahim.vercel.app/blog/the-ultimate-free-claude-code-alternative-build-a-full-stack-ai-engineering-stack-with-opencode-openrouter-openhands-ecc-superpowers): Step-by-step setup of a free, open-source AI engineering stack with OpenCode, OpenRouter, OpenHands, ECC, and Superpowers.
+- [The Ultimate Free Local AI Vibe Coding Setup: OpenCode + OpenRouter + Nemotron](https://mahtamunhoquefahim.vercel.app/blog/the-ultimate-free-local-ai-vibe-coding-setup-opencode-openrouter-nemotron-no-gpu-required): A free, privacy-friendly AI coding assistant that runs on any laptop, no GPU required.
 - [The 800-Rating Cliff: A Curated Problem Sheet for C++ Beginners](https://mahtamunhoquefahim.vercel.app/blog/curated-800-rated-problem-sheet-for-cpp-beginners): 30 hand-curated Codeforces 800-rated problems for C++ beginners learning OOP, with a roadmap and solutions.
-- [How to Survive a Breakup (Youngs' Method)](https://mahtamunhoquefahim.vercel.app/blog/how-to-survive-breakup-youngs-method): Neuroplasticity-based guide for 18–25 year olds on rewiring the brain after heartbreak.
+- [Rewiring Heartbreak: The Snowy Hill Analogy Every 21-Year-Old Needs Right Now](https://mahtamunhoquefahim.vercel.app/blog/rewiring-heartbreak-snowy-hill-analogy): Neuroplasticity-based guide for 18-25 year olds on carving a new path after a breakup.
 - [Learn Differential Equations for Free: The Interactive Course](https://mahtamunhoquefahim.vercel.app/blog/free-learn-differential-equations-interactive-course): Overview of LearnDE, a free interactive DE course built on H.K. Dass's textbook with quizzes and certificates.
 - [Build Your Own AI Dev Team for Free: 5 Custom Agents with Ollama & Continue.dev](https://mahtamunhoquefahim.vercel.app/blog/ai-dev-team-ollama-continue-dev-custom-agents): How to set up a private, local AI team of 5 specialised coding agents in VS Code.
 - [How to Get Claude-Level Coding Power for Free with Ollama](https://mahtamunhoquefahim.vercel.app/blog/ollama-claude-level-coding-free-agents): Running local LLMs with Ollama and custom VS Code agents as a free Claude alternative.
 - [How to Turn GitHub Copilot Into a Pro UI/UX Designer (2026 Guide)](https://mahtamunhoquefahim.vercel.app/blog/how-to-turn-github-copilot-into-a-pro-uiux-designer-2026-guide): Prompt engineering and agent setup to get professional UI/UX output from Copilot.
 - [Next.js Roadmap for 2026: Top Resources & Learning Path](https://mahtamunhoquefahim.vercel.app/blog/nextjs-roadmap-for-2026-top-resources-learning-path): Step-by-step Next.js learning roadmap from React fundamentals to advanced server components.
 - [KAIROS: The Hidden Memory System That Turns Claude Code Into a True AI Colleague](https://mahtamunhoquefahim.vercel.app/blog/kairos-the-hidden-memory-system-that-turns-claude-code-into-a-true-ai-colleague): Open-source persistent memory architecture for Claude Code with dream consolidation and sleep/wake cycles.
-- [From Diagnosis to Remission: How AI is Becoming a Cancer Patient's Greatest Ally](https://mahtamunhoquefahim.vercel.app/blog/from-diagnosis-to-remission-how-ai-is-becoming-a-cancer-patients-greatest-ally): How AI is transforming oncology — early detection, personalised treatment, and patient empowerment.
 - [10 Things to Stop Rate Limits in Claude: Master Token Management Like a Pro](https://mahtamunhoquefahim.vercel.app/blog/10-things-to-stop-rate-limits-in-claude-master-token-management-like-a-pro): Practical token management tips to avoid Claude rate limits and improve AI workflow efficiency.
 - [The Ultimate 2026 Guide: Best Free Resources to Learn React.js](https://mahtamunhoquefahim.vercel.app/blog/the-ultimate-2026-guide-best-free-resources-to-learn-reactjs-roadmap-included): Detailed zero-to-job-ready React roadmap with curated free resources.
-- [Why I Stopped Separating Design from Code](https://mahtamunhoquefahim.vercel.app/blog/why-i-stopped-separating-design-from-code): Personal essay on why the design–development handoff is the problem, not the people.
+- [Why I Stopped Separating Design from Code](https://mahtamunhoquefahim.vercel.app/blog/why-i-stopped-separating-design-from-code): Personal essay on why the design-development handoff is the problem, not the people.
 
 ## External Links
 
-- [Design Portfolio](https://mahtamundesigns.vercel.app): Dedicated UI/UX and graphic design portfolio at mahtamundesigns.vercel.app.
-- [GitHub](https://github.com/mahtamun-hoque-fahim): Source code for all open-source projects.
+- [Design Portfolio](https://mahtamundesigns.vercel.app): Dedicated UI/UX and graphic design portfolio.
+- [GitHub](https://github.com/mahtamun-hoque-fahim): Source code for his open-source projects.
 - [LinkedIn](https://linkedin.com/in/mahtamun-hoque-fahim): Professional profile and contact.
 
 ## Tech Stack Summary
 
-**Design:** Figma, Adobe Illustrator, Adobe Photoshop, Framer, After Effects  
-**Frontend:** Next.js 14/16, React, TypeScript, Tailwind CSS, Framer Motion  
-**Backend:** Node.js, Supabase, PostgreSQL, Neon, Drizzle ORM, Prisma, REST APIs  
-**Auth:** Better Auth, Clerk, Auth.js  
-**DevOps:** Vercel, GitHub, Git, Docker (basics), CI/CD  
-**Other:** WebCrypto, Web Speech API, WASM, Liveblocks, Ably, Stripe, Resend
+**Design:** Figma, Adobe Suite, Framer, brand identity, motion design
+**Frontend:** Next.js, React, TypeScript, Tailwind CSS, MUI, Framer Motion, Zustand
+**Backend:** Node.js, PostgreSQL, Neon, Drizzle ORM
+**Auth:** Better Auth, Clerk, Auth.js
+**Platform:** Vercel, GitHub
+**Other:** WebCrypto, WebAssembly, Web Speech API, Liveblocks, Ably, Stripe, Resend, Cloudinary, KaTeX
